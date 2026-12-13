@@ -1,0 +1,6 @@
+# Attribution and scope
+
+- **Original implementation** · Harisankar P, 2026. The [MIT License](LICENSE) applies to original project software and accompanying original technical instructions and architecture diagrams to the extent the author can license them. Development included AI assistance.
+- **Historical facts and data** · [Olist, Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/olistbr/brazilian-ecommerce) via Kaggle. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en). See [data attribution, modifications and conditions](DATA_LICENSE.md). The software license does not relicense source records, processed datasets, separately protected findings or adapted artifacts.
+- **Tools and dependencies** · [Python](https://www.python.org/), [PostgreSQL](https://www.postgresql.org/), the Python packages in [requirements.txt](requirements.txt), Microsoft Excel, Power Query and Power BI remain subject to their respective terms. The report generator references Microsoft Fabric schema identifiers. GitHub supports Mermaid diagram syntax. No ownership of these tools, marks or schemas is claimed.
+- **Visual materials** · The technical diagrams describe this implementation. No dashboard screenshots, third-party artwork, cached reports or dataset-derived image files are included.

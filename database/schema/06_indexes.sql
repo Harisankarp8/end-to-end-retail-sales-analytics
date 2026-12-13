@@ -1,0 +1,12 @@
+CREATE INDEX ix_customers_customer_unique_id ON core.customers (customer_unique_id);
+CREATE INDEX ix_customers_customer_state ON core.customers (customer_state);
+CREATE INDEX ix_customers_customer_zip_code_prefix ON core.customers (customer_zip_code_prefix);
+CREATE INDEX ix_sellers_seller_zip_code_prefix ON core.sellers (seller_zip_code_prefix);
+CREATE INDEX ix_products_category ON core.products (category);
+CREATE INDEX ix_orders_customer_id ON core.orders (customer_id);
+CREATE INDEX ix_orders_order_purchase_timestamp ON core.orders (order_purchase_timestamp);
+CREATE INDEX ix_orders_order_status ON core.orders (order_status);
+CREATE INDEX ix_order_items_product_id ON core.order_items (product_id);
+CREATE INDEX ix_order_items_seller_id ON core.order_items (seller_id);
+CREATE INDEX ix_reviews_order_id ON core.reviews (order_id);
+CREATE INDEX ix_order_summary_customer_id ON core.order_summary (customer_id);
